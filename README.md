@@ -61,13 +61,6 @@ Run
 python main.py
 ```
 
----
-
-## Screenshots
-
-(Add screenshots here)
-
----
 
 ## Future Improvements
 
